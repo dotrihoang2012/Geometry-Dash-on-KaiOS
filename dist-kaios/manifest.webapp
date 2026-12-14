@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "name": "Geometry Dash",
+  "description": "Geometry Dash for KaiOS",
+  "launch_path": "/index.html",
+  "icons": {
+    "56": "/icons/icon_56.png",
+    "112": "/icons/icon_112.png",
+    "128": "/icons/icon_128.png"
+  },
+  "developer": {
+    "name": "RobTop Games",
+    "url": "https://www.robtopgames.com/"
+  },
+  "type": "privileged",
+  "categories": ["games"],
+  "orientation": [
+    "landscape-primary",
+    "landscape-secondary",
+    "portrait-primary",
+    "portrait-secondary",
+    "landscape",
+    "portrait"
+  ],
+  "fullscreen": false,
+  "installs_allowed_from": ["*"],
+  "locales": {
+    "en": {
+      "name": "Geometry Dash",
+      "description": "Geometry Dash for KaiOS"
+    }
+  },
+  "activities": {},
+  "permissions": {
+    "systemXHR": {
+      "description": "Required to search and download online Geometry Dash levels"
+    },
+    "storage": {},
+    "device-storage:sdcard": { "access": "readwrite" }
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Nightly</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <canvas id="gameCanvas" width="320" height="240"></canvas>
+
+  <audio id="musicAudio" preload="auto" loop></audio>
+  <audio id="sfx1" preload="auto"></audio>
+  <audio id="sfx2" preload="auto"></audio>
+  <audio id="sfx3" preload="auto"></audio>
+
+  <!-- sprite atlases (works on file:// without CORS) -->
+  <script src="assets/sprites/atlas-data.js"></script>
+
+  <!-- core -->
+  <script src="js/core/00-polyfills.js"></script>
+  <script src="js/core/01-constants.js"></script>
+  <script src="js/core/02-gameloop.js"></script>
+  <script src="js/core/03-audio.js"></script>
+  <script src="js/core/03b-music-env.js"></script>
+  <script src="js/core/04-input.js"></script>
+  <script src="js/core/05-renderer.js"></script>
+  <script src="js/core/06-assets.js"></script>
+  <script src="js/core/07-storage.js"></script>
+  <script src="js/core/08-objectpool.js"></script>
+
+  <!-- game -->
+  <script src="js/game/10-gamemanager.js"></script>
+  <script src="js/game/11-levelmanager.js"></script>
+  <script src="js/game/12-physics.js"></script>
+  <script src="js/game/14-camera.js"></script>
+  <script src="js/game/15-gd-api.js"></script>
+  <script src="js/game/20-mode-cube.js"></script>
+
+  <!-- player modes -->
+  <script src="js/modes/mode-cube.js"></script>
+  <script src="js/modes/mode-ship.js"></script>
+  <script src="js/modes/mode-ball.js"></script>
+  <script src="js/modes/mode-ufo.js"></script>
+  <script src="js/modes/mode-wave.js"></script>
+  <script src="js/modes/mode-robot.js"></script>
+  <script src="js/modes/mode-spider.js"></script>
+
+  <!-- ui + levels (lazy-loaded per level) -->
+  <script src="js/ui/40-menu-home.js"></script>
+  <script src="js/ui/44-menu-debug.js"></script>
+  <script src="js/levels/60-levels-meta.js"></script>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function() {
+      if (window.GameManager) {
+        GameManager.boot();
+      }
+    });
+  </script>
+</body>
+</html>
